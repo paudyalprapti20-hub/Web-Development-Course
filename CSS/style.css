@@ -1,0 +1,26 @@
+/* p{
+    color: red;
+    background-color: bisque;
+}
+h1{
+    color: blue;
+    background-color: yellow;
+    font-size: 50px;
+}
+body{
+    background-color: paleturquoise;
+} */
+
+h1 {
+    color: orange;
+}
+p{
+    color: green;
+}
+body{
+    background-color: azure;
+}
+span{
+    color: blue;
+    background-color: antiquewhite;
+}
